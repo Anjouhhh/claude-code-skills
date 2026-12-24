@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agent Knowledge Box"
+  short_description: "Maintain sourced project knowledge"
+  default_prompt: "Use Agent Knowledge Box to run a dry knowledge-layer maintenance pass on selected source files."
+
+policy:
+  allow_implicit_invocation: false
