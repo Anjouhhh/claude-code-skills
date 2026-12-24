@@ -1,0 +1,12 @@
+# Private local adapters
+references/private-adapters.local.md
+
+# Generated toy wiki outputs
+examples/toy-vault/wiki/*
+!examples/toy-vault/wiki/README.md
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
